@@ -1,12 +1,13 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import { projects as works } from "@/data/projects";
+import { projects } from "@/data/projects";
 import SEO from "@/components/SEO/SEO";
 
 const GOTHIC = "'Cinzel', Georgia, serif";
 const CORMORANT = "'Cormorant Garamond', Georgia, serif";
 const dim = (a: number) => `rgba(245,244,242,${a})`;
+const works = projects.filter((work) => work.id !== "desnudo");
 
 export default function Works() {
   const [hoveredId, setHoveredId] = useState<string | null>(null);

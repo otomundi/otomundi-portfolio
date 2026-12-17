@@ -109,7 +109,7 @@ function StreamingLinks({
   );
 }
 
-function PhotoGallery({ photos }: { photos: string[] }) {
+function PhotoGallery({ label, photos }: { label: string; photos: string[] }) {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   function prevLightbox() {
@@ -127,7 +127,7 @@ function PhotoGallery({ photos }: { photos: string[] }) {
           className="text-[9px] tracking-[0.4em] uppercase"
           style={{ color: "rgba(245,244,242,0.25)" }}
         >
-          Photography
+          {label}
         </p>
       </div>
 
@@ -508,7 +508,12 @@ export default function ProjectDetail({ projectId }: { projectId?: string } = {}
               <VideoEmbed url={work.media.videoUrl} thumbnail={work.media.videoThumbnail} />
             )}
 
-            {work.media.photos.length > 0 && <PhotoGallery photos={work.media.photos} />}
+            {work.media.photos.length > 0 && (
+              <PhotoGallery label="Artwork" photos={work.media.photos} />
+            )}
+            {work.media.stills && work.media.stills.length > 0 && (
+              <PhotoGallery label="Stills" photos={work.media.stills} />
+            )}
 
             <div
               className="mt-20 pt-8 grid grid-cols-2 gap-4"

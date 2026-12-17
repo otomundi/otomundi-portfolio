@@ -37,6 +37,28 @@ import piensaenmiGallery7 from "@/assets/images/projects/piensaenmi/PIENSAENMI_G
 import piensaenmiGallery8 from "@/assets/images/projects/piensaenmi/PIENSAENMI_GALLERY_8.jpg";
 import piensaenmiGallery9 from "@/assets/images/projects/piensaenmi/PIENSAENMI_GALLERY_9.jpg";
 
+import piensaenmiStill0015 from "@/assets/images/projects/piensaenmi/stills/_DSC0015-3.webp";
+import piensaenmiStill0031 from "@/assets/images/projects/piensaenmi/stills/_DSC0031.webp";
+import piensaenmiStill0032 from "@/assets/images/projects/piensaenmi/stills/_DSC0032.webp";
+import piensaenmiStill0055 from "@/assets/images/projects/piensaenmi/stills/_DSC0055.webp";
+import piensaenmiStill0061 from "@/assets/images/projects/piensaenmi/stills/_DSC0061.webp";
+import piensaenmiStill0068 from "@/assets/images/projects/piensaenmi/stills/_DSC0068.webp";
+import piensaenmiStill0071 from "@/assets/images/projects/piensaenmi/stills/_DSC0071.webp";
+import piensaenmiStill0091 from "@/assets/images/projects/piensaenmi/stills/_DSC0091.webp";
+import piensaenmiStill0391 from "@/assets/images/projects/piensaenmi/stills/_DSC0391-2.webp";
+import piensaenmiStill0400 from "@/assets/images/projects/piensaenmi/stills/_DSC0400.webp";
+import piensaenmiStill0405 from "@/assets/images/projects/piensaenmi/stills/_DSC0405.webp";
+import piensaenmiStill0426 from "@/assets/images/projects/piensaenmi/stills/_DSC0426.webp";
+import piensaenmiStill0442 from "@/assets/images/projects/piensaenmi/stills/_DSC0442.webp";
+import piensaenmiStill0458 from "@/assets/images/projects/piensaenmi/stills/_DSC0458.webp";
+import piensaenmiStill0652 from "@/assets/images/projects/piensaenmi/stills/_DSC0652.webp";
+import piensaenmiStill0674 from "@/assets/images/projects/piensaenmi/stills/_DSC0674-2.webp";
+import piensaenmiStill0676 from "@/assets/images/projects/piensaenmi/stills/_DSC0676.webp";
+import piensaenmiStill0706 from "@/assets/images/projects/piensaenmi/stills/_DSC0706.webp";
+import piensaenmiStill0709 from "@/assets/images/projects/piensaenmi/stills/_DSC0709.webp";
+import piensaenmiStill0750 from "@/assets/images/projects/piensaenmi/stills/_DSC0750.webp";
+import piensaenmiStill0921 from "@/assets/images/projects/piensaenmi/stills/_DSC0921.webp";
+
 export interface WorkCredit {
   role: string;
   name: string;
@@ -54,6 +76,7 @@ export interface WorkMedia {
   appleMusicUrl?: string;
   audioUrl?: string;
   photos: string[];
+  stills?: string[];
 }
 
 export interface Work {
@@ -84,12 +107,63 @@ export interface Work {
 
 export const projects: Work[] = [
   {
+    id: "piensaenmi",
+    title: "PIENSAENMÍ",
+    artist: "ótomundi",
+    medium: "music, video art, photography series",
+    format: "music, video art, photography series",
+    duration: "3'18",
+    year: 2026,
+    location: "Barcelona",
+    language: "english",
+    genre: "soft rock",
+    releaseDate: "",
+    creditsDate: "14/08/2026",
+    description: "PIENSAENMÍ is a soft rock video artwork and photography series by ótomundi.",
+    longDescription: "",
+    image: piensaenmiArtwork,
+    credits: [
+      { role: "creative director, songwriter & artist", name: "ótomundi", instagram: "https://instagram.com/otomundi" },
+      { role: "visual artist & videographer", name: "Sofia Masiello", instagram: "#" },
+      { role: "still photographer", name: "Cristina Bigas", instagram: "#" },
+      { role: "guitarist", name: "Pau Roca", instagram: "#" },
+      { role: "special appearance", name: "Claudia Jara Boguña", instagram: "#" },
+      { role: "costume designer", name: "Viktra Studio", instagram: "#" },
+      { role: "sound engineer", name: "Alberto Perez", instagram: "#" },
+    ],
+    media: {
+      videoUrl: "https://www.youtube.com/embed/MngYBmK03SM",
+      videoLink: "https://youtu.be/MngYBmK03SM",
+      videoThumbnail: "https://img.youtube.com/vi/MngYBmK03SM/maxresdefault.jpg",
+      soundcloudUrl: "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/otomundi/piensaenmi&color=%23730623&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
+      soundcloudLink: "https://on.soundcloud.com/EKvBdMfPbbPfyH0L13",
+      soundcloudHeight: 166,
+      spotifyUrl: "https://open.spotify.com/track/2hnq2HCzt5zqCRWfpYvIVT",
+      appleMusicUrl: "https://music.apple.com/us/song/piensaenm%C3%AD/6799448938",
+      audioUrl: "",
+      photos: [
+        piensaenmiGallery1, piensaenmiGallery2, piensaenmiGallery3,
+        piensaenmiGallery4, piensaenmiGallery5, piensaenmiGallery6,
+        piensaenmiGallery7, piensaenmiGallery8, piensaenmiGallery9,
+      ],
+      stills: [
+        piensaenmiStill0015, piensaenmiStill0031, piensaenmiStill0032,
+        piensaenmiStill0055, piensaenmiStill0061, piensaenmiStill0068,
+        piensaenmiStill0071, piensaenmiStill0091, piensaenmiStill0391,
+        piensaenmiStill0400, piensaenmiStill0405, piensaenmiStill0426,
+        piensaenmiStill0442, piensaenmiStill0458, piensaenmiStill0652,
+        piensaenmiStill0674, piensaenmiStill0676, piensaenmiStill0706,
+        piensaenmiStill0709, piensaenmiStill0750, piensaenmiStill0921,
+      ],
+    },
+  },
+  {
     id: "euvim",
     title: "EUVIM",
     artist: "ótomundi",
-    medium: "music, audiovisual film, photographic series",
-    format: "music, audiovisual film, photographic series",
-    duration: "4'15 song, film, 11 photographs",
+    medium: "music, video art, photography series",
+    format: "music, video art, photography series",
+    duration: "4'15",
     year: 2026,
     location: "Barcelona",
     language: "portuguese",
@@ -128,54 +202,12 @@ export const projects: Work[] = [
     },
   },
   {
-    id: "piensaenmi",
-    title: "PIENSAENMÍ",
-    artist: "ótomundi",
-    medium: "music, audiovisual film, photographic series",
-    format: "music, audiovisual film, photographic series",
-    duration: "3'18",
-    year: 2026,
-    location: "Barcelona",
-    language: "english",
-    genre: "post-rock",
-    releaseDate: "",
-    creditsDate: "14/08/2026",
-    description: "PIENSAENMÍ is a post-rock audiovisual work and photographic series by ótomundi.",
-    longDescription: "",
-    image: piensaenmiArtwork,
-    credits: [
-      { role: "creative director, songwriter & artist", name: "ótomundi", instagram: "https://instagram.com/otomundi" },
-      { role: "visual artist & videographer", name: "Sofia Masiello", instagram: "#" },
-      { role: "still photographer", name: "Cristina Bigas", instagram: "#" },
-      { role: "guitarist", name: "Pau Roca", instagram: "#" },
-      { role: "special appearance", name: "Claudia Jara Boguña", instagram: "#" },
-      { role: "costume designer", name: "Viktra Studio", instagram: "#" },
-      { role: "sound engineer", name: "Alberto Perez", instagram: "#" },
-    ],
-    media: {
-      videoUrl: "https://www.youtube.com/embed/MngYBmK03SM",
-      videoLink: "https://youtu.be/MngYBmK03SM",
-      videoThumbnail: "https://img.youtube.com/vi/MngYBmK03SM/maxresdefault.jpg",
-      soundcloudUrl: "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/otomundi/piensaenmi&color=%23730623&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
-      soundcloudLink: "https://on.soundcloud.com/EKvBdMfPbbPfyH0L13",
-      soundcloudHeight: 166,
-      spotifyUrl: "https://open.spotify.com/track/2hnq2HCzt5zqCRWfpYvIVT",
-      appleMusicUrl: "https://music.apple.com/us/song/piensaenm%C3%AD/6799448938",
-      audioUrl: "",
-      photos: [
-        piensaenmiGallery1, piensaenmiGallery2, piensaenmiGallery3,
-        piensaenmiGallery4, piensaenmiGallery5, piensaenmiGallery6,
-        piensaenmiGallery7, piensaenmiGallery8, piensaenmiGallery9,
-      ],
-    },
-  },
-  {
     id: "sky",
-    title: "SKY",
+    title: "NOSKY",
     artist: "ótomundi, Ilya Havok",
-    medium: "music, photographic series",
-    format: "music, photographic series",
-    duration: "4'04 song, 11 photographs",
+    medium: "music, photography series",
+    format: "music, photography series",
+    duration: "4'04",
     year: 2025,
     location: "Luanda, Barcelona",
     language: "portuguese",
@@ -208,9 +240,9 @@ export const projects: Work[] = [
     id: "tigre",
     title: "TIGRE",
     artist: "ótomundi",
-    medium: "music EP, audiovisual film",
-    format: "music EP, audiovisual film",
-    duration: "3 songs, 3'25 film",
+    medium: "music EP, video art",
+    format: "music EP, video art",
+    duration: "3 songs, 8'26",
     year: 2025,
     location: "Berguedà, Barcelona",
     language: "portuguese, english",
